@@ -11,3 +11,4 @@ langgraph
 tiktoken
 sqlalchemy
 pypdf
+beautifulsoup4
