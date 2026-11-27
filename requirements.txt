@@ -10,3 +10,4 @@ langchain-groq
 langgraph
 tiktoken
 sqlalchemy
+pypdf
